@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Gloria Jeans System</title>
+  <link rel="stylesheet" href="CSS/profile_styles.css">
+  <style>
+    .products-section {
+      padding: 20px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      margin: 20px auto;
+      max-width: 1200px;
+    }
+
+    .products-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .search-container {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 30px;
+      gap: 10px;
+    }
+
+    .search-container input {
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      width: 280px;
+      font-size: 14px;
+    }
+
+    .products-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .products-table th,
+    .products-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #e0e6ed;
+      text-align: center;
+    }
+
+    .products-table th {
+      background-color: #f4f7f9;
+      font-weight: 600;
+      color: #2c3e50;
+    }
+
+    .products-table tr:hover {
+      background-color: #f9fbfd;
+    }
+
+    .availability-yes {
+      color: green;
+      font-weight: bold;
+    }
+
+    .availability-no {
+      color: red;
+      font-weight: bold;
+    }
+
+    .no-products {
+      text-align: center;
+      padding: 40px;
+      color: #777;
+    }
+
+    .no-products i {
+      font-size: 48px;
+      margin-bottom: 15px;
+      color: #ddd;
+    }
+
+    .query-selector {
+        margin-bottom: 30px;
+        padding: 20px;
+    }
+
+    h3 {
+        margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <main class="content">
+    <section class="products-section">
+      <h2><i class="fas fa-box"></i> Product Inventory</h2>
+
+      <div class="products-header">
+        <div class="search-container">
+          <input type="text" id="search-by-name" placeholder="Search by product name">
+          <input type="text" id="search-by-id" placeholder="Search by product number">
+        </div>
+      </div>
+
+      <select id="product-query-selector" class="query-selector">
+  <option value="">-- Select Query --</option>
+  <option value="available_in_branch">Available in My Branch</option>
+  <option value="drinks_by_type">All Drinks (Hot/Cold)</option>
+  <option value="available_foods">Available Food Items</option>
+  <option value="unavailable_products">Unavailable Products</option>
+  <option value="count_by_category">Count by Category</option>
+</select>
+
+
+      <table class="products-table">
+        <thead>
+          <tr>
+            <th>Product ID</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Sizes</th>
+            <th>Available?</th>
+            <th>Branch</th>
+          </tr>
+        </thead>
+        <tbody id="products-table-body">
+          <!-- dynamically inserted -->
+        </tbody>
+      </table>
+
+      <div id="no-products" class="no-products" style="display: none;">
+        <i class="fas fa-box-open"></i>
+        <h3>No products found</h3>
+        <p>Try different search criteria.</p>
+      </div>
+
+      <!-- Category Count Table -->
+<div id="category-count-section" style="display: none; margin-top: 40px;">
+  <h3>Product Count by Category</h3>
+  <table class="products-table">
+    <thead>
+      <tr>
+        <th>Category Name</th>
+        <th>Product Count</th>
+      </tr>
+    </thead>
+    <tbody id="category-count-body">
+      <!-- dynamically filled -->
+    </tbody>
+  </table>
+</div>
+    </section>
+  </main>
+
+</body>
+</html>

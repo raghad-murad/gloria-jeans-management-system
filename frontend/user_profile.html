@@ -1,0 +1,117 @@
+<!-- profile.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gloria Jeans Management System - Profile</title>
+    <link rel="stylesheet" href="CSS/profile_styles.css">
+</head>
+<body>
+    
+    <!-- Main Content -->
+    <main class="content">
+        <section class="profile-section">
+            <h2>User Profile</h2>
+            <div class="profile-info">
+                <img src="img/user.png" alt="User Profile Picture" class="profile-picture">
+                <div class="info-container">
+                    <p><strong>Name:</strong> <span id="employee-name"></span></p>
+                    <p><strong>Employee ID:</strong> <span id="employee-id"></span></p>
+                    <p><strong>Branch ID:</strong> <span id="branch-id"></span></p>
+                    <p><strong>Role:</strong> <span id="role"></span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="edit-section">
+            <div id="profile-error-message" class="error-message" style="display: none;"></div>
+            <div id="profile-success-message" class="success-message" style="display: none;"></div>
+            <h3>Edit Profile</h3>
+            <form id="edit-profile-form">
+                <label for="new-username">New Username:</label>
+                <input type="text" id="new-username" name="newUsername" required>
+                <button type="submit">Update Username</button>
+            </form>
+
+            <form id="change-password-form">
+                <label for="old-password">Old Password:</label>
+                <input type="password" id="old-password" name="oldPassword" required>
+                <label for="new-password">New Password:</label>
+                <input type="password" id="new-password" name="newPassword" required>
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirmPassword" required>
+                <button type="submit">Change Password</button>
+            </form>
+        </section>
+
+        <section class="branch-employees-section" id="branch-manager-section" style="display: none;">
+            <h3>Branch Employees Management</h3>
+
+            <!-- Search Input -->
+            <div class="search-container">
+                <input type="text" id="employee-search" placeholder="Search by employee name..." />
+            </div>
+
+            <!-- Filter by Role -->
+            <div class="filter-container">
+                <label for="role-filter">Filter by Role:</label>
+                <select id="role-filter">
+                    <option value="">All Roles</option>
+                    <option value="Manager">Manager</option>
+                    <option value="Cashier">Cashier</option>
+                    <option value="Barista">Barista</option>
+                    <option value="Inventory Clerk">Inventory Clerk</option>
+                </select>
+            </div>
+
+            <div id="employee-error-message" class="error-message" style="display: none;"></div>
+            <div id="employee-success-message" class="success-message" style="display: none;"></div>
+            <div class="table-container">
+                <table class="employees-table">
+                    <thead>
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Name</th>
+                            <th>Salary</th>
+                            <th>Role</th>
+                            <th>Username</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="branch-employees-table">
+                        <!-- To be populated with data -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Add this block here -->
+            <div class="user-management-header">
+                <button id="toggle-add-employee" class="btn-add">
+                    <i class="fas fa-plus"></i> Add New Employee
+                </button>
+            </div>
+        </section>
+
+        <section class="orders-section">
+            <h3>Orders You Made</h3>
+            <div class="orders-table-container">
+                <table class="orders-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-table-body">
+                        <!-- Will be populated with data -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

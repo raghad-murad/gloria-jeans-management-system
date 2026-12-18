@@ -1,0 +1,77 @@
+/* Reset default margin and padding, and set box-sizing for all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif; 
+}
+
+/* Ensure the body takes at least the full height of the screen and uses flex layout */
+body {
+    display: flex;
+    min-height: 100vh; 
+    background: #f5f5f5; 
+}
+
+/* Main content area styling */
+.content {
+    margin-left: 110px; 
+    padding: 30px; 
+    width: calc(100% - 80px); 
+    min-height: 100vh; 
+}
+
+/* Common styles for section containers like stats, branch info, and sales */
+.stats-section,
+.current-branch,
+.sales-section {
+    background: white; 
+    border-radius: 12px; 
+    padding: 25px; 
+    margin-bottom: 30px; 
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1); 
+}
+
+/* Styling for section headings */
+h2 {
+    color: #155332; 
+    margin-bottom: 25px;
+    font-size: 1.8em; 
+}
+
+/* Grid layouts for displaying multiple cards in a responsive way */
+.stats-grid,
+.branch-stats,
+.sales-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; 
+}
+
+/* Individual statistic card style */
+.stat-card {
+    background: #f8f9fa; 
+    padding: 20px; 
+    border-radius: 10px; 
+    text-align: center; 
+    transition: transform 0.3s; 
+}
+
+/* Hover effect lifts the card slightly */
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Subtitle inside each stat card */
+.stat-card h3 {
+    color: #7f8c8d; 
+    margin-bottom: 10px; 
+    font-size: 1.1em; 
+}
+
+/* Statistic value shown in bold and colored */
+.stat-value {
+    color: #155332; 
+    font-size: 2em; 
+    font-weight: bold; 
+}

@@ -1,0 +1,217 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling - Fullscreen background with gradient and centered login container */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to right, #e6b348, #78540e); /* Attractive gold-brown gradient */
+    display: flex;
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    height: 100vh; /* Full screen height */
+    overflow: hidden; /* Prevent scrollbars */
+}
+
+/* Main Login Container - Holds both left and right sections */
+.login-container {
+    display: flex;
+    width: 95%;
+    max-width: 1200px;
+    height: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.8); /* Strong shadow for depth */
+}
+
+/* Left Section - Background video with logo, title, and description */
+.left-section {
+    position: relative;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+/* Background Video Container */
+.background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1; /* Behind content */
+}
+
+#bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cover the entire section */
+}
+
+/* Semi-transparent overlay to improve text readability over video */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Dark semi-transparent layer */
+}
+
+/* Logo styling in the left section */
+.left-section .logo {
+    width: 100px;
+    margin-bottom: 1rem;
+}
+
+/* Title and paragraph styles in the left section */
+.left-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.left-section p {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: white;
+    text-align: center;
+}
+
+/* Content wrapper with fade transition for sign-in/sign-up toggle */
+.content {
+    text-align: center;
+    transition: opacity 0.5s ease;
+}
+
+.hidden {
+    display: none; /* Used to hide elements when switching views */
+}
+
+/* Divider line between title and button */
+.divider {
+    width: 100%;
+    border: 0;
+    border-top: 3px solid white;
+    margin: 2rem 0;
+}
+
+/* Sign Up Button in the left section */
+.signup-btn {
+    padding: 12px 24px;
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signup-btn:hover {
+    background: white;
+    color: #78540e;
+}
+
+/* Right Section - White background form area */
+.right-section {
+    background: white;
+    width: 70%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Form wrapper with max width for better layout */
+.form-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+}
+
+/* Error message styling */
+.error-message {
+    background-color: #ffe0e0;
+    padding: 10px;
+    border-left: 4px solid red;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Success message styling */
+.success-message {
+    background-color: #e6ffe6;
+    border-left: 4px solid green;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #006600;
+}
+
+/* Form group styling (label + input) */
+.form-group {
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: #666;
+    text-align: left;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    direction: ltr; /* Ensure inputs are LTR */
+    text-align: left;
+}
+
+/* Submit buttons in forms */
+.signup-btn {
+    width: 100%;
+    padding: 12px;
+    background: #78540e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.signup-btn:hover {
+    background: #d4a02c;
+}
+
+/* Responsive Styles for Tablets and Smaller Screens */
+@media (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+    .left-section {
+        height: 200px;
+    }
+}

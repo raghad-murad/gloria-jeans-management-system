@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gloria Jeans - Home</title>
+    <link rel="stylesheet" href="CSS/home_styles.css">
+</head>
+<body>
+    
+    <main class="content">
+        <!-- General Stats Section -->
+        <section class="stats-section">
+            <h2>Overall Branches Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Branches</h3>
+                    <p class="stat-value" id="total-branches">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Employees</h3>
+                    <p class="stat-value" id="total-employees">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Customers</h3>
+                    <p class="stat-value" id="total-customers">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Suppliers</h3>
+                    <p class="stat-value" id="total-suppliers">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Current Branch Section -->
+        <section class="current-branch">
+            <h2>Current Branch (#<span id="branch-id">1</span>)</h2>
+            <div class="branch-stats">
+                <div class="stat-card">
+                    <h3>Employees</h3>
+                    <p class="stat-value" id="branch-employees">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Orders</h3>
+                    <p class="stat-value" id="branch-orders">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Sales</h3>
+                    <p class="stat-value" id="branch-sales">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sales Section -->
+        <section class="sales-section">
+            <h2>Today's Performance</h2>
+            <div class="sales-stats">
+                <div class="stat-card">
+                    <h3>Today's Sales</h3>
+                    <p class="stat-value">₪<span id="today-sales">0</span></p>
+                </div>
+                <div class="stat-card">
+                    <h3>Today's Orders</h3>
+                    <p class="stat-value" id="today-orders">0</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- External Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Gloria Jeans - Management System - Sign In & Sign Up</title>
+    <link rel="stylesheet" href="CSS/signin_signup_styles.css">
+    <script src="JS/signin_signup_main.js"></script>
+</head>
+<body>
+
+    <!-- Container -->
+    <div class="login-container">
+
+        <!-- Left Section -->
+        <div class="left-section" id="left-section">
+            <div class="background-container">
+                <video autoplay muted loop id="bg-video">
+                    <source src="video/coffee_background_login.mp4" type="video/mp4">
+                    </video>
+                <div class="overlay"></div> <!-- Dark overlay for better text visibility -->
+            </div>
+            
+            <div class="content" id="signin-content">
+                <img src="img/logo.png" alt="Logo" class="logo">
+                <h2>Welcome Back!</h2>
+                <p>To keep connected with us, please login with your personal info.</p>
+                <hr class="divider">
+                <p>Don't have an account?</p>
+                <button class="signup-btn" onclick="toggleSections()">Sign Up</button>
+            </div>
+
+            <div class="content hidden" id="signup-content">
+                <img src="img/logo.png" alt="Logo" class="logo">
+                <h2>Create Account</h2>
+                <p>To start using our system, please create an account.</p>
+                <hr class="divider">
+                <p>Already have an account?</p>
+                <button class="signup-btn" onclick="toggleSections()">Sign In</button>
+            </div>
+        </div>
+
+        <!-- Right Section -->
+        <div class="right-section" id="right-section">
+            <!-- Sign In Form -->
+            <div class="form-container" id="signin-form">
+                <h2>Sign In</h2>
+                <form id="loginForm">
+                    <!-- Error message container -->
+                    <div id="login-error-message" class="error-message" style="display: none; color: red;"></div>
+
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> User Name</label>
+                        <input type="text" id="username" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                    <button type="submit" class="signup-btn">Log In</button>
+                </form>
+            </div>
+
+            <!-- Sign Up Form -->
+            <div class="form-container hidden" id="signup-form">
+                <h2>Create Account</h2>
+                <form id="registerForm">
+                    <!-- Error message container -->
+                    <div id="signin-error-message" class="error-message" style="display: none; color: red;"></div>
+
+                    <div id="signin-success-message" class="success-message" style="display: none;"></div>
+
+                    <div class="form-group">
+                        <label for="username"><i class="fas fa-user"></i> User Name</label>
+                        <input type="text" id="signup-username" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="employeeId"><i class="fas fa-id-card"></i> Employee ID</label>
+                        <input type="text" id="employeeId" placeholder="Enter your employee ID" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="branch"><i class="fas fa-map-marker-alt"></i> Branch</label>
+                        <input type="text" id="branch" placeholder="Enter your branch number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> Password</label>
+                        <input type="password" id="signup-password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword"><i class="fas fa-lock"></i> Confirm Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                    </div>
+                    <button type="submit" class="signup-btn">Save</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
